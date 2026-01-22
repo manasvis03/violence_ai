@@ -1,0 +1,56 @@
+# ========== EXCLUDE THESE (DO NOT PUSH) ==========
+
+# Virtual Environment
+venv/
+env/
+ENV/
+.venv
+
+# Training Data (raw videos - too large)
+data/
+datasets/
+
+# Trained Model (too large for GitHub - auto-downloaded from Google Drive)
+model/violence_model.h5
+
+# Temporary Files
+temp/
+tmp/
+*.tmp
+*.log
+
+# Python Cache
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+*.egg-info/
+*.egg
+build/
+dist/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Testing
+.pytest_cache/
+.coverage
+
+# ========== INCLUDE THESE (DO PUSH) ==========
+# src/ - INCLUDED (source code)
+# app/ - INCLUDED (Streamlit UI)
+# model/  - INCLUDED (directory created at runtime)
+# outputs/ - INCLUDED (generated plots)
+# README.md, requirements.txt - INCLUDED (documentation)
